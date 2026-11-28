@@ -1,0 +1,10 @@
+# 입력 데이터 & 결과물 — 올리지 않음
+기출자료_PDF/
+week_words/
+week_words.txt
+*.xlsx
+*.csv
+단어_예문_정리_by_week_and_word.txt
+__pycache__/
+*.pyc
+.DS_Store
